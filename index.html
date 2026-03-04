@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Discover undervalued stocks in India with in-depth fundamental analysis. Make informed investment decisions with our top value stock picks for February 2026.">
+    <title>ValueInvest India | Top Undervalued Stocks & Fundamental Analysis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <div class="logo">
+                <span class="logo-icon">▲</span>
+                <span class="logo-text">ValueInvest<span>India</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#dashboard" class="active">Market Dashboard</a></li>
+                <li><a href="#analysis">Analysis Method</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <div class="header-actions">
+                <button id="sendMailBtn" class="btn btn-primary" style="margin-right: 10px;">Send Email Report</button>
+                <button id="updateBtn" class="btn btn-outline">Update Data</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge">February 2026 Analysis</span>
+                    <h1>Identify <span class="gradient-text">Undervalued Gems</span> in the Indian Market</h1>
+                    <p>Deep-dive fundamental analysis into stocks trading below their intrinsic value. Built for
+                        long-term wealth creation.</p>
+                </div>
+                <div class="market-overview">
+                    <div class="stat-card">
+                        <span class="stat-label">Nifty 50</span>
+                        <span class="stat-value">22,450.20</span>
+                        <span class="stat-change positive">+0.85% ↑</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Sensex</span>
+                        <span class="stat-value">73,142.80</span>
+                        <span class="stat-change positive">+0.72% ↑</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="dashboard" class="dashboard-section container">
+            <div class="section-header">
+                <h2>Undervalued Value Picks</h2>
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">All Sectors</button>
+                    <button class="filter-btn" data-filter="Banking">Banking</button>
+                    <button class="filter-btn" data-filter="Energy">Energy</button>
+                    <button class="filter-btn" data-filter="Finance">Finance</button>
+                    <button class="filter-btn" data-filter="Defense">Defense</button>
+                </div>
+            </div>
+
+            <div class="stocks-grid" id="stocksGrid">
+                <!-- Stocks will be injected by JavaScript -->
+            </div>
+        </section>
+
+        <section id="analysis" class="analysis-method container">
+            <div class="method-card">
+                <div class="method-info">
+                    <h2>Our Fundamental Scoring</h2>
+                    <p>We evaluate stocks based on a multi-factor model focusing on intrinsic value and growth
+                        potential.</p>
+                    <div class="method-grid">
+                        <div class="method-item">
+                            <span class="item-icon">📉</span>
+                            <h3>Relative P/E</h3>
+                            <p>Analyzing P/E ratios against 5-year historical averages and industry peers.</p>
+                        </div>
+                        <div class="method-item">
+                            <span class="item-icon">💰</span>
+                            <h3>Free Cash Flow</h3>
+                            <p>Prioritizing companies with consistent and growing cash generation.</p>
+                        </div>
+                        <div class="method-item">
+                            <span class="item-icon">🏛️</span>
+                            <h3>Debt-to-Equity</h3>
+                            <p>Filtering for robust balance sheets and manageable leverage.</p>
+                        </div>
+                        <div class="method-item">
+                            <span class="item-icon">📈</span>
+                            <h3>ROE & ROCE</h3>
+                            <p>Ensuring capital efficiency and shareholder value creation.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-icon">▲</span>
+                    <span class="logo-text">ValueInvest<span>India</span></span>
+                </div>
+                <p>Empowering Indian investors with institutional-grade fundamental analysis.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Stock Screener</a></li>
+                        <li><a href="#">Market News</a></li>
+                        <li><a href="#">Learning Hub</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; 2026 ValueInvest India. All rights reserved.</p>
+            <p class="disclaimer-text">Disclaimer: Investment in securities market are subject to market risks. Read all
+                the related documents carefully before investing.</p>
+        </div>
+    </footer>
+
+    <!-- Fixed UI Elements -->
+    <div id="stockModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modalBody">
+                <!-- Content injected by JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
