@@ -1,0 +1,30 @@
+name: Daily Value Stock Report
+
+on:
+  schedule:
+    # Runs at 8:30 AM IST (3:00 AM UTC) every day, Mon-Sat
+    - cron: '0 3 * * 1-6'
+  workflow_dispatch:
+    # Manual trigger from GitHub UI
+
+jobs:
+  send-report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm install axios cheerio nodemailer
+
+      - name: Run Daily Report
+        env:
+          EMAIL_USER: ${{ secrets.EMAIL_USER }}
+          EMAIL_PASS: ${{ secrets.EMAIL_PASS }}
+          EMAIL_RECEIVER: ${{ secrets.EMAIL_RECEIVER }}
+        run: node daily_report.js
